@@ -23,4 +23,4 @@
 Ready to start monitoring your local LLM performance? 
 
 Get the latest version from the [Releases](../../releases) page.
-      
+       
